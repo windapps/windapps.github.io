@@ -1,10 +1,23 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mileday</title>
+  <title>Mileday: Gün Sayacı ve Geri Sayım</title>
   <meta name="description" content="Mileday: Her gün sayılır. Önemli günlerine kaç gün kaldığını ya da kaç gün geçtiğini takip et.">
+  <link rel="canonical" href="https://windapps.github.io/mileday/">
+  <link rel="alternate" hreflang="tr" href="https://windapps.github.io/mileday/">
+  <link rel="alternate" hreflang="en" href="https://windapps.github.io/mileday/en/">
+  <link rel="alternate" hreflang="de" href="https://windapps.github.io/mileday/de/">
+  <link rel="alternate" hreflang="es" href="https://windapps.github.io/mileday/es/">
+  <link rel="alternate" hreflang="fr" href="https://windapps.github.io/mileday/fr/">
+  <link rel="alternate" hreflang="pt-BR" href="https://windapps.github.io/mileday/pt-br/">
+  <link rel="alternate" hreflang="ar" href="https://windapps.github.io/mileday/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://windapps.github.io/mileday/en/">
+  <meta property="og:title" content="Mileday: Gün Sayacı ve Geri Sayım">
+  <meta property="og:description" content="Mileday: Her gün sayılır. Önemli günlerine kaç gün kaldığını ya da kaç gün geçtiğini takip et.">
+  <meta property="og:url" content="https://windapps.github.io/mileday/">
+  <meta property="og:image" content="https://windapps.github.io/assets/icons/mileday.png">
   <meta name="theme-color" content="#F7F6FC" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0F1020" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="../assets/icons/mileday.png">
@@ -28,7 +41,7 @@
         <div class="app-head">
           <img src="../assets/icons/mileday.png" alt="Mileday uygulama ikonu" width="72" height="72">
           <div>
-            <h2>Mileday</h2>
+            <h1>Mileday</h1>
             <p>Her gün sayılır</p>
             <span class="status">Google Play'de</span>
           </div>
@@ -36,9 +49,42 @@
         <p class="desc">Önemli günlerine kaç gün kaldığını ya da kaç gün geçtiğini tek bakışta gör. Tatilini, doğum gününü, sınavını ya da bıraktığın bir alışkanlığı takip et.</p>
         <div class="actions">
           <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.windtech.mileday&amp;hl=tr">Google Play'den indir</a>
-          <a class="btn btn-ghost" href="privacy.html">Gizlilik politikası</a>
+          <a class="btn btn-ghost" href="privacy.html#tr">Gizlilik politikası</a>
         </div>
       </article>
+
+      <section class="section">
+        <h2>Kaç gün kaldı?</h2>
+        <div class="day-links">
+          <a class="day-link" href="ramazana-kac-gun-kaldi/">
+            <span class="day-link-name">Ramazan</span>
+            <span class="day-link-count" data-counter="compact" data-dates="2027-02-08,2028-01-28" data-locale="tr-TR" data-units="{&quot;other&quot;:&quot;gün kaldı&quot;}" data-today="Bugün!" data-past="Yeni tarih henüz eklenmedi"></span>
+          </a>
+          <a class="day-link" href="ramazan-bayramina-kac-gun-kaldi/">
+            <span class="day-link-name">Ramazan Bayramı</span>
+            <span class="day-link-count" data-counter="compact" data-dates="2027-03-09,2028-02-26" data-locale="tr-TR" data-units="{&quot;other&quot;:&quot;gün kaldı&quot;}" data-today="Bugün!" data-past="Yeni tarih henüz eklenmedi"></span>
+          </a>
+          <a class="day-link" href="kurban-bayramina-kac-gun-kaldi/">
+            <span class="day-link-name">Kurban Bayramı</span>
+            <span class="day-link-count" data-counter="compact" data-dates="2027-05-16,2028-05-05" data-locale="tr-TR" data-units="{&quot;other&quot;:&quot;gün kaldı&quot;}" data-today="Bugün!" data-past="Yeni tarih henüz eklenmedi"></span>
+          </a>
+          <a class="day-link" href="yksye-kac-gun-kaldi/">
+            <span class="day-link-name">YKS 2027</span>
+            <span class="day-link-count" data-counter="compact" data-dates="2027-06-19" data-locale="tr-TR" data-units="{&quot;other&quot;:&quot;gün kaldı&quot;}" data-today="Bugün!" data-past="Yeni tarih henüz eklenmedi"></span>
+          </a>
+          <a class="day-link" href="yilbasina-kac-gun-kaldi/">
+            <span class="day-link-name">Yılbaşı</span>
+            <span class="day-link-count" data-counter="compact" data-rule="01-01" data-locale="tr-TR" data-units="{&quot;other&quot;:&quot;gün kaldı&quot;}" data-today="Bugün!" data-past="Yeni tarih henüz eklenmedi"></span>
+          </a>
+          <a class="day-link" href="sevgililer-gunune-kac-gun-kaldi/">
+            <span class="day-link-name">Sevgililer Günü</span>
+            <span class="day-link-count" data-counter="compact" data-rule="02-14" data-locale="tr-TR" data-units="{&quot;other&quot;:&quot;gün kaldı&quot;}" data-today="Bugün!" data-past="Yeni tarih henüz eklenmedi"></span>
+          </a>
+          <a class="day-link" href="safak-sayaci/">
+            <span class="day-link-name">Şafak sayacı</span>
+          </a>
+        </div>
+      </section>
 
       <section class="section">
         <h2>Neler yapabilirsin?</h2>
@@ -73,15 +119,25 @@
       <section class="section">
         <h2>Gizlilik</h2>
         <div class="feature">
-          <p>Mileday hesap gerektirmez; sayaçların yalnızca cihazında saklanır. Ayrıntılar için <a href="privacy.html">gizlilik politikasına</a> göz at.</p>
+          <p>Mileday hesap gerektirmez; sayaçların yalnızca cihazında saklanır. Ayrıntılar için <a href="privacy.html#tr">gizlilik politikasına</a> göz at.</p>
         </div>
       </section>
     </main>
 
     <footer>
+      <nav class="languages" aria-label="Diller">
+        <a href="./" lang="tr" hreflang="tr" aria-current="true">Türkçe</a>
+        <a href="en/" lang="en" hreflang="en">English</a>
+        <a href="de/" lang="de" hreflang="de">Deutsch</a>
+        <a href="es/" lang="es" hreflang="es">Español</a>
+        <a href="fr/" lang="fr" hreflang="fr">Français</a>
+        <a href="pt-br/" lang="pt-BR" hreflang="pt-BR">Português</a>
+        <a href="ar/" lang="ar" hreflang="ar">العربية</a>
+      </nav>
       <span>© 2026 Wind Apps</span>
       <span>Sorular ve destek: <a href="mailto:windapps.dev@gmail.com">windapps.dev@gmail.com</a></span>
     </footer>
   </div>
+  <script src="../assets/day-counter.js" defer></script>
 </body>
 </html>
